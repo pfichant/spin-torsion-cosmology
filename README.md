@@ -15,6 +15,7 @@ Licence CC BY 4.0 · Pascal Fichant, independent researcher, Montpellier · `p.f
 | [`Foundation_2/`](Foundation_2) | *Foundation II: The Chiral Universe* | [10.5281/zenodo.20629237](https://doi.org/10.5281/zenodo.20629237) |
 | [`Foundation_3/`](Foundation_3) | *Foundation III — Cosmological Physics* | [10.5281/zenodo.22359982](https://doi.org/10.5281/zenodo.22359982) |
 | [`Architecture/`](Architecture) | *Architecture of the Corpus* (FR and EN PDFs, version registers) | [10.5281/zenodo.22778507](https://doi.org/10.5281/zenodo.22778507) |
+| [`Video/`](Video) | *From Black Hole to Child Universe* (animated outreach video, FR and EN; illustrates one scenario, not a result) | — |
 
 Each paper folder holds the PDF of the paper (`01_Paper_Publication/`), the scripts (`02_Scientific_Code/`) and its own README, which lists every script and the figure or number it produces. The PDFs are also deposited on Zenodo with each paper; the LaTeX sources are not published in this repository.
 
