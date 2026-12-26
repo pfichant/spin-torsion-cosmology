@@ -14,9 +14,9 @@ An animated video, computed entirely by code, that illustrates one scenario of t
 
 ## Watch
 
-<!-- When the videos are on YouTube, add the two links here. -->
+On YouTube: **[English version](https://youtu.be/dgAQCgdCkaE)** (3 min 40) · **[French version](https://youtu.be/CCo6-_yyWSY)** (3 min 42)
 
-The MP4 files (1080p, about 107 MB each) are too large for the Git history. They are attached to the release `video-v6.3` on the [Releases page](https://github.com/pfichant/spin-torsion-cosmology/releases).
+To download: the MP4 files (1080p, about 107 MB each) are too large for the Git history. They are attached to the release `video-v6.3` on the [Releases page](https://github.com/pfichant/spin-torsion-cosmology/releases).
 
 | File | Language | Length | Introduction voice |
 |---|---|---|---|
