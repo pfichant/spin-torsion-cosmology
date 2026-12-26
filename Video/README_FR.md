@@ -14,9 +14,9 @@ Une vidéo animée, entièrement calculée par des programmes, qui illustre un s
 
 ## Regarder
 
-<!-- Quand les vidéos seront sur YouTube, ajouter les deux liens ici. -->
+Sur YouTube : **[version française](https://youtu.be/CCo6-_yyWSY)** (3 min 42) · **[version anglaise](https://youtu.be/dgAQCgdCkaE)** (3 min 40)
 
-Les fichiers MP4 (1080p, environ 107 Mo chacun) sont trop lourds pour l'historique Git. Ils sont joints à la version `video-v6.3`, dans la [page Releases](https://github.com/pfichant/spin-torsion-cosmology/releases).
+Pour télécharger : les fichiers MP4 (1080p, environ 107 Mo chacun) sont trop lourds pour l'historique Git. Ils sont joints à la version `video-v6.3`, dans la [page Releases](https://github.com/pfichant/spin-torsion-cosmology/releases).
 
 | Fichier | Langue | Durée | Voix de l'introduction |
 |---|---|---|---|
