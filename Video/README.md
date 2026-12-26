@@ -4,7 +4,7 @@
 
 An animated video, computed entirely by code, that illustrates one scenario of the Einstein-Cartan Framework (ECF): the collapse of a massive star, a black hole whose core is halted by torsion, and the possible birth of a child universe.
 
-**Version 6.3** · 26 December 2026 · Pascal Fichant, independent researcher, Montpellier · Licence CC BY 4.0
+**Version 6.3** · 26 December 2026 · Pascal Fichant, independent researcher, Montpellier · Licence CC BY 4.0 · doi: [10.5281/zenodo.25656026](https://doi.org/10.5281/zenodo.25656026)
 
 ![Four frames of the video: black hole after the supernova, core and gravitational waves, bridge, split screen](preview.jpg)
 
@@ -22,6 +22,8 @@ The MP4 files (1080p, about 107 MB each) are too large for the Git history. They
 |---|---|---|---|
 | `ecf_child_universe_v6_3_EN.mp4` | English | 3 min 40 | Synthetic, cloned from the author's voice with the author's consent |
 | `ecf_univers_enfant_v6_3.mp4` | French | 3 min 42 | The author's own voice |
+
+The Zenodo record archives this repository at the time of the release. It does not contain the MP4 files.
 
 Checksums: [`SHA256SUMS_videos.txt`](SHA256SUMS_videos.txt).
 

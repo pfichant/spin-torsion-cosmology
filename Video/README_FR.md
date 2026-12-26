@@ -4,7 +4,7 @@
 
 Une vidéo animée, entièrement calculée par des programmes, qui illustre un scénario de l'Einstein-Cartan Framework (ECF) : l'effondrement d'une étoile massive, un trou noir dont le cœur est arrêté par la torsion, et la naissance possible d'un univers-enfant.
 
-**Version 6.3** · 26 décembre 2026 · Pascal Fichant, chercheur indépendant, Montpellier · Licence CC BY 4.0
+**Version 6.3** · 26 décembre 2026 · Pascal Fichant, chercheur indépendant, Montpellier · Licence CC BY 4.0 · doi : [10.5281/zenodo.25656026](https://doi.org/10.5281/zenodo.25656026)
 
 ![Quatre images de la vidéo : trou noir après la supernova, cœur et ondes gravitationnelles, pont, écran partagé](preview.jpg)
 
@@ -22,6 +22,8 @@ Les fichiers MP4 (1080p, environ 107 Mo chacun) sont trop lourds pour l'historiq
 |---|---|---|---|
 | `ecf_univers_enfant_v6_3.mp4` | Français | 3 min 42 | Voix de l'auteur |
 | `ecf_child_universe_v6_3_EN.mp4` | Anglais | 3 min 40 | Voix de synthèse, clonée de celle de l'auteur avec son accord |
+
+Le dépôt Zenodo archive ce dépôt GitHub au moment de la Release. Il ne contient pas les fichiers MP4.
 
 Empreintes : [`SHA256SUMS_videos.txt`](SHA256SUMS_videos.txt).
 
