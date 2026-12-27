@@ -14,7 +14,7 @@ An animated video, computed by code, that presents the dark sector proposed by t
 
 ## Watch
 
-YouTube links for version 1.1: to be added when the videos are published (English 6 min 56, French 6 min 42).
+On YouTube: **[English version](https://youtu.be/pT2qGv7wZks)** (6 min 56) · **[French version](https://youtu.be/Tz8B1hM7ydQ)** (6 min 42)
 
 | File | Language | Length | Introduction voice |
 |---|---|---|---|

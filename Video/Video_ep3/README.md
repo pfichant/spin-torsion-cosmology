@@ -14,7 +14,7 @@ An animated video, computed by code, on the Micro-Knots proposed by the Einstein
 
 ## Watch
 
-YouTube links for version 1.1: to be added when the videos are published (English 6 min 22, French 6 min 00).
+On YouTube: **[English version](https://youtu.be/K_8XcZg88aA)** (6 min 22) · **[French version](https://youtu.be/zYIgjH93L9A)** (6 min 00)
 
 | File | Language | Length | Introduction voice |
 |---|---|---|---|

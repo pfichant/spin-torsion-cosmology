@@ -14,7 +14,7 @@ Une vidéo animée, calculée par le code, sur les micro-nœuds proposés par l'
 
 ## Voir la vidéo
 
-Liens YouTube de la version 1.1 : ajoutés à la publication des vidéos (français 6 min 00, anglais 6 min 22).
+Sur YouTube : **[version française](https://youtu.be/zYIgjH93L9A)** (6 min 00) · **[version anglaise](https://youtu.be/K_8XcZg88aA)** (6 min 22)
 
 | Fichier | Langue | Durée | Voix de l'introduction |
 |---|---|---|---|

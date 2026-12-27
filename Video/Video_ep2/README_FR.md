@@ -14,7 +14,7 @@ Une vidéo animée, calculée par le code, qui présente le secteur sombre propo
 
 ## Voir la vidéo
 
-Liens YouTube de la version 1.1 : ajoutés à la publication des vidéos (français 6 min 42, anglais 6 min 56).
+Sur YouTube : **[version française](https://youtu.be/Tz8B1hM7ydQ)** (6 min 42) · **[version anglaise](https://youtu.be/pT2qGv7wZks)** (6 min 56)
 
 | Fichier | Langue | Durée | Voix de l'introduction |
 |---|---|---|---|
