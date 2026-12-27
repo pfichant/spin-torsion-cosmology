@@ -16,6 +16,8 @@ Licence CC BY 4.0 · Pascal Fichant, independent researcher, Montpellier · `p.f
 | [`Foundation_3/`](Foundation_3) | *Foundation III — Cosmological Physics* | [10.5281/zenodo.22359982](https://doi.org/10.5281/zenodo.22359982) |
 | [`Architecture/`](Architecture) | *Architecture of the Corpus* (FR and EN PDFs, version registers) | [10.5281/zenodo.22778507](https://doi.org/10.5281/zenodo.22778507) |
 | [`Video/`](Video) | *From Black Hole to Child Universe* (animated outreach video, watch in [English](https://youtu.be/dgAQCgdCkaE) or [French](https://youtu.be/CCo6-_yyWSY); illustrates one scenario, not a result) | [10.5281/zenodo.25656026](https://doi.org/10.5281/zenodo.25656026) (v6.3) |
+| [`Video_ep2/`](Video_ep2) | *The Dark Sector: One Geometry, Several Species* (episode 2, animated outreach video in English and French; not a result) | none yet (v1.1) |
+| [`Video_ep3/`](Video_ep3) | *Micro-Knots: Dark Matter Made of Geometry?* (episode 3, animated outreach video in English and French; not a result) | none yet (v1.1) |
 
 Each paper folder holds the PDF of the paper (`01_Paper_Publication/`), the scripts (`02_Scientific_Code/`) and its own README, which lists every script and the figure or number it produces. The PDFs are also deposited on Zenodo with each paper; the LaTeX sources are not published in this repository.
 
