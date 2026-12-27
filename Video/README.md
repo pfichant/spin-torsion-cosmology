@@ -2,6 +2,8 @@
 
 *[Version française](README_FR.md)*
 
+**Series:** this folder is episode 1 · [Episode 2: The Dark Sector](Video_ep2/README.md) · [Episode 3: Micro-Knots](Video_ep3/README.md)
+
 An animated video, computed entirely by code, that illustrates one scenario of the Einstein-Cartan Framework (ECF): the collapse of a massive star, a black hole whose core is halted by torsion, and the possible birth of a child universe.
 
 **Version 6.3** · 26 December 2026 · Pascal Fichant, independent researcher, Montpellier · Licence CC BY 4.0 · doi: [10.5281/zenodo.25656026](https://doi.org/10.5281/zenodo.25656026)
