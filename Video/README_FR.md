@@ -2,6 +2,8 @@
 
 *[English version](README.md)*
 
+**Série :** ce dossier est l'épisode 1 · [Épisode 2 : Le secteur sombre](Video_ep2/README_FR.md) · [Épisode 3 : Les micro-nœuds](Video_ep3/README_FR.md)
+
 Une vidéo animée, entièrement calculée par des programmes, qui illustre un scénario de l'Einstein-Cartan Framework (ECF) : l'effondrement d'une étoile massive, un trou noir dont le cœur est arrêté par la torsion, et la naissance possible d'un univers-enfant.
 
 **Version 6.3** · 26 décembre 2026 · Pascal Fichant, chercheur indépendant, Montpellier · Licence CC BY 4.0 · doi : [10.5281/zenodo.25656026](https://doi.org/10.5281/zenodo.25656026)
