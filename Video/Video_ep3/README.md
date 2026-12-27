@@ -65,7 +65,7 @@ Requires Python 3.13 (version used), [ffmpeg](https://ffmpeg.org) with libx264 a
 **This episode reuses three extracts of episode 2.** Keep `Video_ep2/` next to `Video_ep3/` and build episode 2 first, in the same language.
 
 ```bash
-cd Video_ep3
+cd Video/Video_ep3
 pip install -r requirements.txt
 python reproduire.py --controle                 # first: recomputes 6 frames and compares them with controle/
 python ../Video_ep2/reproduire.py --langue en   # episode 2, English

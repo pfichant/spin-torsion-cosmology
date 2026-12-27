@@ -65,7 +65,7 @@ Il faut Python 3.13 (version utilisée), [ffmpeg](https://ffmpeg.org) avec libx2
 **Cet épisode reprend trois extraits de l'épisode 2.** Garder `Video_ep2/` à côté de `Video_ep3/` et produire d'abord l'épisode 2, dans la même langue.
 
 ```bash
-cd Video_ep3
+cd Video/Video_ep3
 pip install -r requirements.txt
 python reproduire.py --controle      # d'abord : recalcule 6 images et les compare à controle/
 python ../Video_ep2/reproduire.py    # épisode 2, français

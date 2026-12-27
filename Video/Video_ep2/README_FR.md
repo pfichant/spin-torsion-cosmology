@@ -63,7 +63,7 @@ Toutes les légendes, avec les instants et les deux langues : [`LEGENDES.md`](LE
 Il faut Python 3.13 (version utilisée), [ffmpeg](https://ffmpeg.org) avec libx264 et libass (6.1 utilisé), environ 1,5 Go de disque pour les deux langues. Aucune carte graphique n'est nécessaire.
 
 ```bash
-cd Video_ep2
+cd Video/Video_ep2
 pip install -r requirements.txt
 python reproduire.py --controle     # d'abord : recalcule 6 images et les compare à controle/
 python reproduire.py                # version française

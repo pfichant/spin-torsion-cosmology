@@ -63,7 +63,7 @@ All captions, with times and both languages: [`LEGENDES.md`](LEGENDES.md).
 Requires Python 3.13 (version used), [ffmpeg](https://ffmpeg.org) with libx264 and libass (6.1 used), about 1.5 GB of disk for both languages. No graphics card is needed. Program messages and comments are in French.
 
 ```bash
-cd Video_ep2
+cd Video/Video_ep2
 pip install -r requirements.txt
 python reproduire.py --controle     # first: recomputes 6 frames and compares them with controle/
 python reproduire.py --langue en    # English version
